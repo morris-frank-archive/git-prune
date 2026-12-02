@@ -1,4 +1,4 @@
-<img src="icons/icon.png" align="left" width="160" hspace="16" alt="git-prune logo: a Piranha Plant rising from its pipe">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="git-prune icon">
 
 <h3>git-prune</h3>
 
